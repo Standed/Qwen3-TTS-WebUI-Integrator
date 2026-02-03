@@ -1,5 +1,9 @@
 # Qwen3-TTS Windows 一键整合包 (优化版)
 
+<div align="center">
+  <img src="optimized_version/asserts/791da651-784d-4767-8f3c-f8b7b84517cd.png" alt="Qwen3-TTS 宣传图" width="100%">
+</div>
+
 本项目是由 **西羊石AI视频** 制作的 Qwen3-TTS Windows 本地一键整合包。基于阿里 Qwen3-TTS 模型，提供了便捷的 WebUI 界面，支持声音克隆、语音设计和情绪控制。
 
 ## ✨ 主要功能
