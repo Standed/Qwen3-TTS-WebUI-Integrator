@@ -1,0 +1,28 @@
+# 忽略 Python 虚拟环境/整合包自带环境
+walkingwithai/
+venv/
+.venv/
+__pycache__/
+
+# 忽略大型模型文件
+models/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+
+# 忽略输出文件和用户存档
+optimized_version/outputs/
+saved_voices/
+outputs/
+
+# 忽略临时文件和缓存
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# 忽略编译文件
+*.pyd
+*.pyc
